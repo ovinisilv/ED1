@@ -101,9 +101,10 @@ int main()
                                 // o valor de retorno à variável plista
               // Invoca a função mostra, passando como parâmetro o ponteiro
 
-    plista = insere_fim(plista, 999);
+   // plista = insere_fim(plista, 999);
 
-    plista = insere_posicao(plista, 777, 29);
+  //  plista = insere_posicao(plista, 777, 29);
+    plista = apaga_lista(plista);
 
     mostra(plista);   
 
@@ -111,7 +112,7 @@ int main()
 
 
                                 // plista
-    plista = apaga_lista(plista);
+    // plista = apaga_lista(plista);
     
     return 0;
 }
